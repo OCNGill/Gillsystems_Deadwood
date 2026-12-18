@@ -1,6 +1,18 @@
-# CHANGELOG — Gillsystems_games
+# CHANGELOG — Gillsystems_Deadwood
 
 All notable changes to Gillsystems games. Format based on Keep a Changelog.
+
+## [2026-12-17] — Repository renamed: Gillsystems_games → Gillsystems_Deadwood
+
+### Changed
+- **Repository renamed** on GitHub and in all local clones (Commander directive 2026-12-17: the repo "is really Deadwood"). The old URL github.com/OCNGill/Gillsystems_games permanently redirects to the new one; the local folder, git remote, README, conductor files and setup_state now carry the new name.
+
+### Verse
+> "A good name is rather to be chosen than great riches, and loving favour rather than silver and gold." — Proverbs 22:1 (ESV)
+>
+> Chosen because the repository now bears the truthful name of what it actually contains — the Deadwood 1864 shooter — rather than a generic umbrella.
+
+---
 
 ## [Unreleased] — 2026-09-20
 

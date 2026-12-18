@@ -13,7 +13,7 @@
 [![Cloud deps](https://img.shields.io/badge/Cloud%20deps-none-success)](conductor/product-guidelines.md)
 [![Docs](https://img.shields.io/badge/7D-Documented-lightgrey)](CHANGELOG.md)
 
-**Gillsystems_games** is the umbrella repository for the Gillsystems open-source game
+**Gillsystems_Deadwood** is the umbrella repository for the Gillsystems open-source game
 portfolio: a set of small, fully offline, browser-playable games plus the product
 definition, track registry and agent roster that govern them. Every game ships under the
 MIT license, runs with zero cloud dependencies, and deploys to
@@ -52,7 +52,7 @@ other games live in their own repositories under the same GitHub org.
 ## What's In This Repo
 
 ```
-Gillsystems_games/
+Gillsystems_Deadwood/
 ├── Deadwood_alien_shooter.html   # Single-file three.js alien shooter (the playable game)
 ├── vendor/
 │   └── three.umd.js              # three.js r157 vendored — offline, no CDN
@@ -91,7 +91,7 @@ Gillsystems_games/
 
 ## Quick Start
 
-1. Clone the repository: `git clone git@github.com:OCNGill/Gillsystems_games.git`
+1. Clone the repository: `git clone git@github.com:OCNGill/Gillsystems_Deadwood.git`
 2. Open `Deadwood_alien_shooter.html` in any modern browser — no build step, no server, no network (three.js is vendored).
 3. Read [`conductor/tracks.md`](conductor/tracks.md) to see what is active and what is next.
 4. Play the sibling games from their own repos — links in the [portfolio table](#game-portfolio).

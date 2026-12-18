@@ -8,7 +8,7 @@ Portfolio of open-source browser games published on gillsystems.net. Currently: 
 
 ## Architecture
 ```
-Gillsystems_games/ (this repo - umbrella)
+Gillsystems_Deadwood/ (this repo - umbrella)
 ├── CHANGELOG.md
 ├── conductor/
 ├── Deadwood_alien_shooter.html (also deployed to gillsystems.net)
